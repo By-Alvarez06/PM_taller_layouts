@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+  <ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      tools:layout_editor_absoluteX="1dp"
+      tools:layout_editor_absoluteY="-1dp">
+
+      <TextView
+        android:id="@+id/textView"
+        android:layout_width="409dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="44dp"
+        android:text="Android APP"
+        android:textAlignment="center"
+        android:textColor="#F44336"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+      <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="32dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <!-- Icono 1 -->
+        <ImageView
+          android:id="@+id/icono_1"
+          android:layout_width="80dp"
+          android:layout_height="80dp"
+          android:layout_marginEnd="16dp"
+          android:background="#E0E0E0"
+          android:contentDescription="Inicio"
+          android:padding="16dp"
+          android:src="@drawable/ic_home" />
+
+        <!-- Icono 2 -->
+        <ImageView
+          android:id="@+id/icono_2"
+          android:layout_width="80dp"
+          android:layout_height="80dp"
+          android:layout_marginEnd="16dp"
+          android:background="#E0E0E0"
+          android:contentDescription="Favoritos"
+          android:padding="16dp"
+          android:src="@drawable/ic_star" />
+
+        <!-- Icono 3 -->
+        <ImageView
+          android:id="@+id/icono_3"
+          android:layout_width="80dp"
+          android:layout_height="80dp"
+          android:background="#E0E0E0"
+          android:contentDescription="Ajustes"
+          android:padding="16dp"
+          android:src="@drawable/ic_settings" />
+
+      </LinearLayout>
+
+      <Button
+        android:id="@+id/button2"
+        android:layout_width="409dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="16dp"
+        android:text="Ventana Home" />
+
+      <LinearLayout
+        android:id="@+id/layoutEjercicios"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="8dp"
+          android:layout_marginBottom="8dp"
+          android:text="Ejercicios del Taller"
+          android:textSize="16sp"
+          android:textStyle="bold" />
+
+        <Button
+          android:id="@+id/btnEjercicio1"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:text="Ejercicio 1: LinearLayout (Perfil)" />
+
+        <Button
+          android:id="@+id/btnEjercicio2"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="8dp"
+          android:text="Ejercicio 2: RelativeLayout (Noticia)" />
+
+        <Button
+          android:id="@+id/btnEjercicio3"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="8dp"
+          android:text="Ejercicio 3: ConstraintLayout (Login)" />
+
+        <Button
+          android:id="@+id/btnEjercicio4"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="8dp"
+          android:text="Ejercicio 4: FrameLayout (Insignia y Banner)" />
+
+        <Button
+          android:id="@+id/btnEjercicio5"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="8dp"
+          android:text="Ejercicio 5: GridLayout (Calculadora)" />
+      </LinearLayout>
+    </LinearLayout>
+  </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
