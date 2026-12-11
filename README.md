@@ -144,8 +144,31 @@ La pantalla de inicio (`MainActivity`) mantiene su diseño original (título, í
 > Espacio reservado para adjuntar las capturas de pantalla de cada ejercicio ejecutándose en el emulador antes de la entrega final:
 >
 > * Menú principal (`MainActivity`)
+
+<img width="512" height="1115" alt="image" src="https://github.com/user-attachments/assets/514e9581-6e6c-4e10-a623-fdd4b4b404f0" />
+
+
 > * Ejercicio 1 (`LinearLayout` — Tarjeta de perfil)
+
+<img width="512" height="1115" alt="image" src="https://github.com/user-attachments/assets/1ae4802f-b51b-4ea6-9d18-af9ec6819dbe" />
+
+
 > * Ejercicio 2 (`RelativeLayout` — Tarjeta de noticia)
+
+<img width="512" height="1115" alt="image" src="https://github.com/user-attachments/assets/e3d0c993-9fa3-4b32-baf5-92c9f4ccde48" />
+
+
 > * Ejercicio 3 (`ConstraintLayout` — Pantalla de login en vertical y horizontal)
+
+<img width="512" height="1115" alt="image" src="https://github.com/user-attachments/assets/52e7c926-11f5-4d32-8603-53d0aa011451" />
+
+
 > * Ejercicio 4 (`FrameLayout` — Ícono con insignia y banner)
+
+<img width="512" height="1115" alt="image" src="https://github.com/user-attachments/assets/aa9ab0f8-9d17-45bd-97e9-ea5effaff5b4" />
+
+
 > * Ejercicio 5 (`GridLayout` — Calculadora básica)
+
+<img width="512" height="1115" alt="image" src="https://github.com/user-attachments/assets/5a609d9a-9ab3-482b-8d91-bb56d20e1808" />
+
