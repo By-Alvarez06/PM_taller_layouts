@@ -4,7 +4,7 @@
     <selectionStates>
       <SelectionState runConfigName="app">
         <option name="selectionMode" value="DROPDOWN" />
-        <DropdownSelection timestamp="2026-12-09T23:26:13.258932608Z">
+        <DropdownSelection timestamp="2026-12-16T23:40:25.028907952Z">
           <Target type="DEFAULT_BOOT">
             <handle>
               <DeviceId pluginId="LocalEmulator" identifier="path=/home/byron1/.android/avd/Pixel_7.avd" />

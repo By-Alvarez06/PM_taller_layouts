@@ -6,4 +6,23 @@
     </style>
 
     <style name="Theme.MyApplication2" parent="Base.Theme.MyApplication2" />
+
+    <!--
+    METODO ANTIGUO (No funciona en Android 12+ / Pixel):
+    <style name="SplashTheme" parent="Base.Theme.MyApplication2">
+        <item name="android:windowBackground">@drawable/splashscreen</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    -->
+
+    <!-- METODO MODERNO (Android 12+ y compatible con versiones anteriores) -->
+    <style name="SplashTheme" parent="Theme.SplashScreen">
+        <!-- Color del fondo del splash screen -->
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <!-- Tu imagen (el sistema se encarga de centrarla y puede recortarla en circulo automáticamente) -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/images</item>
+        <!-- El tema de la app que se aplicará después del splash -->
+        <item name="postSplashScreenTheme">@style/Theme.MyApplication2</item>
+    </style>
 </resources>

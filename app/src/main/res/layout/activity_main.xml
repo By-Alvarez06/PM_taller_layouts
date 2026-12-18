@@ -75,8 +75,26 @@
         android:id="@+id/button2"
         android:layout_width="409dp"
         android:layout_height="58dp"
-        android:layout_marginBottom="16dp"
+        android:layout_marginBottom="8dp"
+        android:layout_gravity="center_horizontal"
         android:text="Ventana Home" />
+
+      <Button
+        android:id="@+id/btnInfoGps"
+        android:layout_width="409dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="8dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Ventana Localización GPS" />
+
+      <!-- Botón nuevo para el Registro de SQLite -->
+      <Button
+        android:id="@+id/btnRegistroSqlite"
+        android:layout_width="409dp"
+        android:layout_height="58dp"
+        android:layout_marginBottom="16dp"
+        android:layout_gravity="center_horizontal"
+        android:text="Formulario Registro Medidor (SQLite)" />
 
       <LinearLayout
         android:id="@+id/layoutEjercicios"

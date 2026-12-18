@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_margin="8dp"
+    android:background="#E8EAF6"
+    android:elevation="2dp">
+
+    <!-- 5. DISEÑO DE UN ÚNICO ELEMENTO DE LA LISTA -->
+    <!-- Título con el formato solicitado: Codigo / Fecha -->
+    <TextView
+        android:id="@+id/tvTituloLista"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"
+        android:text="007Bel / 12-12-2026" />
+
+    <!-- Subtítulo con los detalles -->
+    <TextView
+        android:id="@+id/tvDetalleLista"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:textSize="14sp"
+        android:textColor="#424242"
+        android:text="Consumo: 100m3 | Barrio: Centro\nLat: 0.0, Lon: 0.0" />
+</LinearLayout>

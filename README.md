@@ -93,6 +93,38 @@ La pantalla de inicio (`MainActivity`) mantiene su diseño original (título, í
 
 ---
 
+## Ampliación del Taller: Localización y Base de Datos (SQLite)
+
+Para extender la funcionalidad práctica del proyecto, se agregaron dos nuevos módulos al menú principal que implementan componentes nativos avanzados de Android.
+
+### Módulo GPS: Localización del Dispositivo
+* **Archivos:** `InfoGPS.kt` / `activity_info_gps.xml`
+* **Implementación:**
+  * Uso de la API moderna de Google Play Services: `FusedLocationProviderClient`.
+  * Validación de permisos de ubicación en tiempo de ejecución (`ACCESS_FINE_LOCATION` y `ACCESS_COARSE_LOCATION`). Si el usuario no los tiene, el sistema los solicita y, al aprobarlos (`onRequestPermissionsResult`), obtiene automáticamente las coordenadas.
+  * Interfaz de usuario que exhibe la "Latitud" y "Longitud" actualizadas dinámicamente mediante un botón.
+  * Botón "Regresar" que limpia la pila de actividades (`Intent.FLAG_ACTIVITY_CLEAR_TOP`) para evitar bucles de navegación.
+
+### Módulo SQLite: Registro de Medidores de Agua
+* **Implementación de Base de Datos:**
+  * **Modelo (`Medidor.kt`):** *Data class* que estructura la información de los medidores (Código, Consumo, Barrio, Latitud, Longitud, Fecha).
+  * **Controlador (`MedidorDbHelper.kt`):** Hereda de `SQLiteOpenHelper`. Se encarga de la creación de la base de datos `medidores.db`, su tabla principal, y provee las funciones `insertarMedidor()` y `obtenerTodos()` para escribir y leer datos.
+* **Flujo de Usuario:**
+  * **1. Registro (`RegistroMedidorActivity.kt`):** Pantalla de captura de datos (usando `EditText`). Reutiliza la lógica del módulo GPS para capturar las coordenadas exactas del registro mediante un botón "Obtener GPS". Utiliza `SimpleDateFormat` para sellar automáticamente la fecha del dispositivo en el registro.
+  * **2. Visualización (`ListaMedidoresActivity.kt`):** Una segunda pantalla que exhibe el historial completo de medidores.
+    * Utiliza `RecyclerView` (lista de alto rendimiento) conectado a un adaptador personalizado (`MedidorAdapter.kt`).
+    * Muestra cada registro en tarjetas individuales (`item_medidor.xml`) con el formato requerido: **Código / Fecha** como título azul, seguido de los detalles técnicos.
+
+---
+
+## Personalización de la App
+
+* **Splash Screen Moderno:** Se migró el inicio de la app a la API `androidx.core:core-splashscreen` que soporta de forma nativa los requerimientos de Android 12+. Este método usa `Theme.SplashScreen` y `installSplashScreen()` en el `MainActivity` para cargar la imagen de forma centralizada y limpia, reemplazando la antigua técnica de colocar imágenes en el fondo de la ventana (`layer-list`).
+* **Adaptive Icons:** Se personalizó el icono de la aplicación (`images.png`) actualizando los archivos `ic_launcher.xml` e `ic_launcher_round.xml` (Mipmap). Se implementó un fondo sólido y la imagen de frente para soportar los recortes de iconos dinámicos de los distintos fabricantes (Samsung, Pixel, Xiaomi, etc.).
+* **Iconografía en Pantalla Principal:** Se diseñaron iconos vectoriales (`ic_home`, `ic_star`, `ic_settings`) mediante Vector Drawables para reemplazar los placeholders originales en la barra superior.
+
+---
+
 ## Preguntas de verificación
 
 1. **¿Qué ventaja ofrece `ConstraintLayout` frente a anidar varios `LinearLayout`?**
@@ -171,4 +203,16 @@ La pantalla de inicio (`MainActivity`) mantiene su diseño original (título, í
 > * Ejercicio 5 (`GridLayout` — Calculadora básica)
 
 <img width="512" height="1115" alt="image" src="https://github.com/user-attachments/assets/5a609d9a-9ab3-482b-8d91-bb56d20e1808" />
+
+> * Módulo: Pantalla de Localización GPS
+
+*(Inserta tu captura aquí)*
+
+> * Módulo: Formulario Registro Medidor (SQLite + GPS)
+
+*(Inserta tu captura aquí)*
+
+> * Módulo: Lista de Registros Guardados (SQLite + RecyclerView)
+
+*(Inserta tu captura aquí)*
 

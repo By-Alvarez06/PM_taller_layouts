@@ -7,9 +7,19 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
+        // --- METODO MODERNO PARA SPLASH SCREEN ---
+        installSplashScreen()
+
+        /*
+        --- METODO ANTIGUO (Comentado) ---
+        // MUY IMPORTANTE: Volver al tema original de la app antes de super.onCreate
+        // setTheme(R.style.Theme_MyApplication2)
+        */
+
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         // 1. Primero cargamos el layout
@@ -23,7 +33,17 @@ class MainActivity : AppCompatActivity() {
 
         // 2. Después de setContentView ya podemos buscar el botón y asignarle la acción
         IrVentana1()
+        IrVentanaGPS()
+        IrRegistroSQLite()
         configurarEjercicios()
+    }
+
+    private fun IrRegistroSQLite() {
+        val btnRegistro = findViewById<Button>(R.id.btnRegistroSqlite)
+        btnRegistro.setOnClickListener {
+            val intent = Intent(this, RegistroMedidorActivity::class.java)
+            startActivity(intent)
+        }
     }
 
     private fun IrVentana1() {
@@ -31,6 +51,14 @@ class MainActivity : AppCompatActivity() {
         btn2.setOnClickListener {
             val irHome = Intent(this, HOME::class.java)
             startActivity(irHome)
+        }
+    }
+
+    private fun IrVentanaGPS() {
+        val btnGps = findViewById<Button>(R.id.btnInfoGps)
+        btnGps.setOnClickListener {
+            val irGps = Intent(this, InfoGPS::class.java)
+            startActivity(irGps)
         }
     }
 
