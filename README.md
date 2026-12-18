@@ -206,13 +206,14 @@ Para extender la funcionalidad práctica del proyecto, se agregaron dos nuevos m
 
 > * Módulo: Pantalla de Localización GPS
 
-*(Inserta tu captura aquí)*
+<img width="468" height="1040" alt="image" src="https://github.com/user-attachments/assets/3d2316e0-93d0-4e55-9155-9bac55f6dec9" />
 
 > * Módulo: Formulario Registro Medidor (SQLite + GPS)
 
-*(Inserta tu captura aquí)*
+<img width="468" height="1040" alt="image" src="https://github.com/user-attachments/assets/39fec32a-df68-4fdd-9c83-a3a3917f9df7" />
 
 > * Módulo: Lista de Registros Guardados (SQLite + RecyclerView)
 
-*(Inserta tu captura aquí)*
+<img width="468" height="1040" alt="image" src="https://github.com/user-attachments/assets/05fb8d06-c8eb-474d-9c6f-104b2ad9449a" />
+
 
